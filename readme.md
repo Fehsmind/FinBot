@@ -1,20 +1,35 @@
-Meu primeiro projeto em Python: FinBot!
+# FinBot — Controle Financeiro com Python
 
-Estou desenvolvendo meu primeiro projeto pessoal em Python, chamado FinBot, um pequeno sistema de controle financeiro.
+O **FinBot** é um projeto pessoal desenvolvido em Python com o objetivo de facilitar o gerenciamento de despesas financeiras, permitindo cadastrar, listar e excluir gastos.
 
-A ideia surgiu da vontade de criar algo que fosse útil no meu dia a dia e, ao mesmo tempo, colocar em prática os conhecimentos que venho adquirindo nos estudos.
+O projeto está em desenvolvimento e busca evoluir para um assistente financeiro capaz de integrar planilhas Excel e Inteligência Artificial.
 
-Até agora, consegui implementar:
+## Tecnologias utilizadas
 
-- Cadastro de despesas;
-- Organização dos dados utilizando listas e dicionários;
-- Criação de funções;
-- Armazenamento de informações em arquivos CSV;
-- Leitura automática dos dados salvos;
-- Tratamento de erros.
+- **Python:** desenvolvimento da aplicação e lógica do sistema.
+- **CSV:** armazenamento inicial dos dados.
+- **OpenPyXL:** manipulação e integração com planilhas Excel.
+- **Git e GitHub:** versionamento e gerenciamento do projeto.
 
-Ainda tenho muito a desenvolver, mas estou aprendendo bastante durante o processo, principalmente sobre lógica de programação e organização de código.
+## Próximos passos
 
-Meu objetivo é continuar evoluindo o FinBot, adicionando novas funcionalidades e explorando possibilidades de integração com inteligência artificial.
+O objetivo é transformar o FinBot em um assistente financeiro mais completo, com funcionalidades como:
 
-Esse é mais um passo na minha transição para a área de tecnologia.
+- Registro automático de despesas em planilhas Excel.
+- Organização de gastos por mês e cartão.
+- Consulta de despesas e totais.
+- Geração de relatórios financeiros.
+- Integração com APIs de Inteligência Artificial.
+- Interpretação de comandos escritos em linguagem natural.
+
+## Objetivo do projeto
+
+Este projeto está sendo desenvolvido como parte da minha jornada de aprendizado em programação, com foco em Python, automação, manipulação de arquivos, integração de sistemas e Inteligência Artificial.
+
+Além de desenvolver uma aplicação funcional, o objetivo é colocar em prática conceitos de programação e evoluir continuamente a estrutura do projeto.
+
+---
+
+**Status:** Em desenvolvimento
+
+Desenvolvido com Python.
